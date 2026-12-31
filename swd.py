@@ -83,10 +83,7 @@ def get_score(logits_ref, logits_score, labels, basemodel):
     mean_values_SWT = get_sampling_discrepancy_frequency(logits_ref, logits_score, labels)
     
     if basemodel == "SWT":
-        if ('orca-mini-3b' in args.scoring_model_name and ('gpt4turbo' in args.dataset_file or 'gpt4o' in args.dataset_file)):
-            output_score = -mean_values_SWT
-        else:
-            output_score = mean_values_SWT
+        output_score = mean_values_SWT
     ################################################################
     else:
         output_score = mean_values_SWT
