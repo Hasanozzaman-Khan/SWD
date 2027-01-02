@@ -107,7 +107,6 @@ Use the same alias for `--reference_model_name` and `--scoring_model_name` to ma
 | `falcon-7b` | `tiiuae/falcon-7b` |
 | `qwen3-4b` | `Qwen/Qwen3-4B` |
 | `qwen3-1.7b` | `Qwen/Qwen3-1.7B` |
-| `orca-mini-3b` | `pankajmathur/orca_mini_3b` |
 
 The default cache directory is `../cache`. For local loading, place the model and tokenizer files together under a directory such as `../cache/local.Qwen_Qwen3-1.7B/`. The loader checks this directory before requesting the model by ID. Use `--cache_dir` to change the cache location. Review the model source before running Falcon or Qwen because `model.py` enables `trust_remote_code` for those models.
 
