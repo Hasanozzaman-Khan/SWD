@@ -118,8 +118,8 @@ Start with a single evaluation before launching a batch. The full `main.sh` runs
 | --- | --- |
 | `bash main.sh` | SyncWave on all 30 main files with five proxies |
 | `bash main_baselines.sh` | Six baselines on XSum with OPT-2.7B generations and GPT-J-6B as proxy |
-| `bash swd_won.sh` | SyncWave without reference normalization on 24 main files using Orca Mini 3B |
-| `bash cwt.sh` | WaveDetect on the same 24 files using Orca Mini 3B |
+| `bash swd_won.sh` | SyncWave without reference normalization on 24 main files using GPT-J-6B |
+| `bash cwt.sh` | WaveDetect on the same 24 files using GPT-J-6B |
 
 To compare methods on the same data, reuse the quick-start arguments and change the Python entry point, method, and output prefix as needed.
 
